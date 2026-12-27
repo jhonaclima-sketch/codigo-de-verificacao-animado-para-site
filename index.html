@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Código de Verificação Animado para Site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+<div class="wrap">
+  <header class="topo">
+    <div>
+      <h1>Código de verificação <span class="destaque">animado</span> para site</h1>
+      <p class="sub">Treze telas de código (OTP) prontas para usar: digite o código de exemplo de cada cartão para ver o acerto, erre de propósito para ver o erro — e copie o código do modelo que quiser.</p>
+    </div>
+    <button class="tema-btn" id="btnTema" type="button" aria-label="Alternar tema claro e escuro">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      <span id="temaTxt">Tema escuro</span>
+    </button>
+  </header>
+
+  <div class="busca">
+    <label class="busca-campo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="busca" type="search" placeholder="Buscar modelo: dominó, confete, teclado, vidro…" aria-label="Buscar modelo">
+    </label>
+    <span class="contagem" id="contagem"></span>
+  </div>
+
+  <main class="grade" id="grade"></main>
+  <p class="vazio" id="vazio">Nenhum modelo encontrado. Tente outra palavra.</p>
+
+  <section class="como">
+    <h2>Como usar no seu site</h2>
+    <div class="passos">
+      <div class="passo"><span class="n">1</span><h3>Escolha e copie</h3>
+        <p>Teste os modelos aqui mesmo e clique em <strong>Copiar código</strong> no cartão escolhido.</p></div>
+      <div class="passo"><span class="n">2</span><h3>Cole na sua página</h3>
+        <p>Cole o código onde a tela de verificação deve aparecer. Ele já vem com HTML, CSS e JavaScript juntos.</p></div>
+      <div class="passo"><span class="n">3</span><h3>Troque o código de exemplo</h3>
+        <p>No código colado, troque o valor de <code>CODIGO_CORRETO</code> pela conferência de verdade do seu sistema (o código enviado por SMS ou e-mail).</p></div>
+      <div class="passo"><span class="n">4</span><h3>Ajuste as cores</h3>
+        <p>As cores ficam no começo do CSS, nas variáveis <code>--otp-cor</code> e companhia. Mude uma vez e o modelo inteiro acompanha.</p></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Jonathan Fragoso</footer>
+</div>
+<div class="toast" id="toast" role="status">Código copiado!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
